@@ -63,3 +63,12 @@ The User Registration Module allows new users to create an account in the Online
 
 ## Project Status
 Version 1.0 - Initial Development
+
+
+## User Registration Validation
+
+- Check whether the email address is valid.
+- Password must contain at least 8 characters.
+- Confirm password must match the original password.
+- Display an error message for invalid details.
+- Display a success message after registration.
