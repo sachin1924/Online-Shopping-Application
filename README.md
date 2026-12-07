@@ -37,5 +37,29 @@ The objective of this project is to develop an online shopping application where
 ## Project Team
 Software Development Team
 
+
+
+## User Registration Module
+
+The User Registration Module allows new users to create an account in the Online Shopping Application.
+
+### Features
+- User can enter their full name.
+- User can enter their email address.
+- User can create a password.
+- Confirm password option.
+- Email validation.
+- Password security.
+- Successful registration message.
+
+### Registration Process
+1. Open the registration page.
+2. Enter name, email and password.
+3. Confirm the password.
+4. Click the Register button.
+5. Account is created successfully.
+
+
+
 ## Project Status
 Version 1.0 - Initial Development
